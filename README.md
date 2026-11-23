@@ -514,7 +514,7 @@ each is published.)*
 
 ## About
 
-Built by **Michael Nocito**, data analyst. This project is part of a broader set
+Built by **Michael Nocito**, implementation analyst. This project is part of a broader set
 of analyst learning tools and portfolio work:
 
 - 🎬 **[Hidden Gem Movies](https://github.com/michaelnocito/streaming-hidden-gems)** — the
