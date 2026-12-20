@@ -80,7 +80,7 @@ entries; see [Validation](#validation).*
 > project isn't the final query; it's the process: *noticing* a result that
 > couldn't be real, *diagnosing* the cause, *fixing* it without damaging the raw
 > data, and *validating* the output against reality before trusting it. That
-> troubleshooting loop is most of the actual job of a data analyst, and it's
+> troubleshooting loop is most of the actual job of working with data, and it's
 > documented here step by step so you can follow the reasoning, not just the code.
 
 ### The analysis pipeline at a glance
@@ -314,7 +314,7 @@ is *not* how you comment professional code, and you should know the difference:
 
 So: learn with the training wheels on, then take them off for anything you show
 an employer. Knowing when to comment heavily and when not to is itself a sign of
-an experienced analyst.
+experience.
 
 ### The method (learning mode)
 
@@ -362,7 +362,7 @@ at a time.
 Once you can narrate the analysis, you can *talk* about it: explain why each filter
 exists, defend each threshold, and answer questions about the code in an interview.
 That is worth far more than being able to copy-paste it. (And when you do type the
-SQL to run it, you also pick up the muscle memory for the keys analysts live in —
+SQL to run it, you also pick up the muscle memory for the keys data work lives in —
 parentheses, quotes, `>=`, keyword spellings — so the syntax stops being friction.)
 
 > **The one-line version:** rehearse the read-out-loud comments until they flow
@@ -491,7 +491,7 @@ them locally using the steps above.
 ## Roadmap: Visualizing These Findings
 
 This repo is the **methodology home base** — the cleaning, the SQL, and the
-validation. The same findings are being rendered in the tools analysts are
+validation. The same findings are being rendered in the tools data teams are
 actually hired to use, each highlighting a different question:
 
 - [x] **[Browsable list + live player voting](https://michaelnocito.github.io/steam-hidden-gems-list/)** —
@@ -514,13 +514,13 @@ each is published.)*
 
 ## About
 
-Built by **Michael Nocito**, implementation analyst. This project is part of a broader set
-of analyst learning tools and portfolio work:
+Built by **Michael Nocito**, Implementation Analyst. This project is part of a broader set
+of data learning tools and portfolio work:
 
 - 🎬 **[Hidden Gem Movies](https://github.com/michaelnocito/streaming-hidden-gems)** — the
   companion analysis: the same hunt across IMDb's 12.6M-title dataset
   ([browse the list](https://michaelnocito.github.io/streaming-hidden-gems-list/)).
-- 🧰 **[Analyst Prep Kit](https://michaelnocito.github.io/analyst-prep-kit/)** — hands-on
+- 🧰 **[Skill by Skill](https://michaelnocito.github.io/analyst-prep-kit/)** — hands-on
   Excel, SQL, Python, Power BI, and Tableau practice kits.
 - 🌐 **[michaelnocito.github.io](https://michaelnocito.github.io)** — portfolio & more projects.
 
